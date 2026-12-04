@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - aaas/main
   pull_request:
     branches:
       - main
